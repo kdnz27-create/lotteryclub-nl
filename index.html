@@ -1,0 +1,148 @@
+<!DOCTYPE html>
+<html lang="nl"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1">
+<title>LotteryClub.nl</title>
+<meta name="claude:search" content="Voorbeeldwebsite voor het domein lotteryclub.nl: een loterijclub waar mensen samen delen in loten kopen. Toont actieve clubs met voortgangsbalken, een rekenhulp voor je deel van de prijs en de stappen. Petrol en koraal met een getekende clubkaart. Het domein staat te koop.">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Outfit:wght@400;600;800&display=swap" rel="stylesheet">
+<style>
+:root{color-scheme:light dark;--bg:light-dark(#fff,#08211f);--ink:light-dark(#0a2a28,#e7f4f2);--teal:#0d5a55;--dk:#083c39;--coral:#ff6b55;--mint:light-dark(#e2f3ef,#0f3532);--line:light-dark(#d4e8e4,#1d4a46);
+--acc:var(--coral);--acc-ink:#1b0905;--sale-bg:var(--dk);--sale-ink:#fff;--sale-card:light-dark(#fff,#08211f);--sale-card-ink:var(--ink);--foot-bg:#05201e;--idea-bg:var(--mint);--idea-card:var(--bg);--idea-h:light-dark(var(--teal),var(--coral))}
+:root[data-theme=light]{color-scheme:light}:root[data-theme=dark]{color-scheme:dark}
+*{box-sizing:border-box;min-width:0}html{scroll-padding-top:72px}body{margin:0;overflow-x:clip}img,svg{max-width:100%}
+.wrap{max-width:1240px;margin:0 auto;padding-left:max(16px,4vw);padding-right:max(16px,4vw)}
+button,input,select,textarea{font:inherit}:focus-visible{outline:3px solid var(--acc);outline-offset:2px}
+.fs{background:var(--acc);color:var(--acc-ink);text-align:center;padding:8px 16px;font-weight:600;font-size:15px}.fs a{color:inherit}
+.sale{background:var(--sale-bg);color:var(--sale-ink);padding:clamp(40px,6vw,80px) 0}
+.sale .wrap{display:grid;grid-template-columns:repeat(auto-fit,minmax(min(100%,340px),1fr));gap:clamp(24px,4vw,56px);align-items:start}
+.sale h2{font-size:clamp(32px,5vw,50px);line-height:1.05;margin:0 0 16px}.sale p{max-width:60ch}
+.sale ul{padding:0;list-style:none;margin:20px 0;display:grid;gap:10px}.sale li{padding-left:22px;position:relative}.sale li::before{content:"";position:absolute;left:0;top:.55em;width:10px;height:10px;border-radius:50%;background:var(--acc)}
+.sale form{display:grid;gap:14px;background:var(--sale-card);color:var(--sale-card-ink);padding:clamp(18px,3vw,28px);border-radius:14px;box-shadow:0 20px 50px #0003}
+.sale form h3{margin:0;font-size:22px}.sale label{display:grid;gap:5px;font-size:14px;font-weight:600}
+.sale input,.sale textarea{font-size:16px;padding:11px 12px;border:1px solid #8886;border-radius:8px;background:#fff;color:#111;min-height:44px;width:100%}
+.sale .row2{display:grid;grid-template-columns:repeat(auto-fit,minmax(min(100%,180px),1fr));gap:14px}
+.sale button{min-height:48px;border:0;border-radius:8px;background:var(--acc);color:var(--acc-ink);font-weight:700;font-size:16px;cursor:pointer;padding:0 18px}
+#bout{border-radius:10px;padding:14px;background:#8881;font-size:15px}#bout a{color:inherit;font-weight:700}#bout button{min-height:40px;margin-top:8px}
+.ideas{background:var(--idea-bg,var(--bg));color:var(--idea-ink,var(--ink));padding:clamp(40px,6vw,72px) 0}.ideas h2{font-size:clamp(30px,4.5vw,44px);line-height:1.05;margin:0 0 10px}.ilead{margin:0 0 24px;max-width:60ch;opacity:.85}
+.igrid{display:grid;grid-template-columns:repeat(auto-fit,minmax(min(100%,240px),1fr));gap:16px}.igrid article{background:var(--idea-card,#8881);border-radius:14px;padding:20px}.igrid h3{margin:0 0 6px;font-size:19px;color:var(--idea-h,inherit)}.igrid p{margin:0;font-size:15.5px}
+.foot{background:var(--foot-bg,#111);color:var(--foot-ink,#ddd);padding:28px 0;font-size:14px}.foot p{margin:6px 0}.foot b{font-size:15px}
+body{background:var(--bg);color:var(--ink);font:17px/1.55 Outfit,system-ui,sans-serif}
+header{background:var(--teal);color:#fff}
+header .wrap{display:flex;align-items:center;gap:16px;min-height:70px;flex-wrap:wrap}
+.logo{display:flex;align-items:center;gap:10px;font-weight:800;font-size:24px;color:#fff;text-decoration:none}
+nav{display:flex;gap:2px;margin-left:auto;flex-wrap:wrap}nav a{color:#fff;text-decoration:none;padding:10px 12px;border-radius:8px;font-weight:600}nav a:hover{background:#ffffff1a}
+nav a.cta{background:var(--coral);color:#1b0905}
+.hero{background:var(--teal);color:#fff}
+.hero .wrap{display:grid;grid-template-columns:repeat(auto-fit,minmax(min(100%,380px),1fr));gap:28px;align-items:center;padding-top:clamp(24px,4vw,56px);padding-bottom:clamp(40px,6vw,80px)}
+.hero h1{font-size:clamp(36px,5.4vw,56px);line-height:1.05;margin:0 0 16px}
+.hero p{font-size:19px;max-width:44ch;margin:0 0 24px;opacity:.95}
+.stats{display:flex;gap:28px;margin:0 0 26px;flex-wrap:wrap}.stats b{display:block;font-size:32px;color:var(--coral);line-height:1.1}.stats span{font-size:14px;opacity:.85}
+.btn{display:inline-flex;align-items:center;min-height:50px;padding:0 22px;border-radius:12px;font-weight:700;text-decoration:none;margin:0 8px 8px 0}
+.b1{background:var(--coral);color:#1b0905}.b2{background:#ffffff1f;color:#fff}
+.band{padding:clamp(40px,6vw,72px) 0}
+h2{font-size:clamp(30px,4.5vw,44px);line-height:1.05;margin:0 0 10px}.lead{margin:0 0 28px;max-width:60ch}
+.clubs{display:grid;grid-template-columns:repeat(auto-fit,minmax(min(100%,270px),1fr));gap:18px}
+.club{border:1px solid var(--line);border-radius:18px;padding:22px;display:grid;gap:10px;background:var(--bg)}
+.club h3{margin:0;font-size:22px}.club .g{font-size:15px;opacity:.8;margin:0}
+.bar{height:10px;border-radius:99px;background:var(--mint);overflow:hidden}.bar i{display:block;height:100%;background:var(--coral)}
+.meta{display:flex;justify-content:space-between;font-size:15px;gap:8px;flex-wrap:wrap}.meta b{font-size:18px}
+.club .pot{font-size:30px;font-weight:800;color:var(--teal)}:root[data-theme=dark] .club .pot{color:var(--coral)}@media(prefers-color-scheme:dark){:root:not([data-theme=light]) .club .pot{color:var(--coral)}}
+.calc{background:var(--mint)}
+.cc{display:grid;grid-template-columns:repeat(auto-fit,minmax(min(100%,340px),1fr));gap:32px;align-items:center}
+.cf{display:grid;gap:18px}.cf label{display:grid;gap:6px;font-weight:600}
+.cf select,.cf input[type=range]{width:100%;min-height:44px;font-size:16px}
+.cf select{padding:10px;border-radius:10px;border:1px solid var(--line);background:var(--bg);color:var(--ink)}
+input[type=range]{accent-color:var(--coral)}
+.out{background:var(--teal);color:#fff;border-radius:20px;padding:28px}.out .big{font-size:clamp(44px,7vw,72px);font-weight:800;line-height:1;color:var(--coral)}.out p{margin:8px 0 0}
+.steps{display:grid;grid-template-columns:repeat(auto-fit,minmax(min(100%,220px),1fr));gap:18px}
+.step{background:var(--mint);border-radius:18px;padding:22px}.step h3{margin:0 0 6px;font-size:21px}.step p{margin:0}
+.small{font-size:14px;opacity:.75}
+</style></head><body>
+<div class="fs"><b>lotteryclub.nl</b> is te koop · <a href="#te-koop">Doe een bod</a></div>
+<header><div class="wrap">
+<a class="logo" href="#"><svg width="40" height="32" viewBox="0 0 40 32" aria-hidden="true"><circle cx="12" cy="16" r="10" fill="#ff6b55"/><circle cx="20" cy="16" r="10" fill="#fff" opacity=".9"/><circle cx="28" cy="16" r="10" fill="#9fe1d6" opacity=".9"/></svg>LotteryClub</a>
+<nav><a href="#clubs">Clubs</a><a href="#reken">Rekenhulp</a><a href="#hoe">Zo werkt het</a><a class="cta" href="#te-koop">Te koop</a></nav>
+</div></header>
+<section class="hero"><div class="wrap">
+<div>
+<h1>Samen meer kans op de grote loterijprijzen</h1>
+<p>Koop een deel in een club, speel mee met tientallen loten tegelijk en deel elke prijs eerlijk.</p>
+<div class="stats"><div><b>100</b><span>delen per club</span></div><div><b>€ 5</b><span>per deel</span></div><div><b>40×</b><span>meer loten</span></div></div>
+<a class="btn b1" href="#clubs">Bekijk de clubs</a><a class="btn b2" href="#te-koop">Koop dit domein</a>
+</div>
+<svg viewBox="0 0 520 360" role="img" aria-label="Clubkaart met leden en loterijballen">
+<ellipse cx="260" cy="336" rx="200" ry="14" fill="#042e2b" opacity=".5"/>
+<g transform="rotate(-4 260 180)">
+<rect x="60" y="60" width="400" height="250" rx="22" fill="#0a4743"/>
+<rect x="60" y="60" width="400" height="250" rx="22" fill="url(#cg)"/>
+<rect x="60" y="230" width="400" height="16" fill="#ff6b55"/>
+<text x="90" y="108" fill="#fff" font-family="Outfit" font-weight="800" font-size="26">LotteryClub</text>
+<text x="90" y="134" fill="#9fe1d6" font-family="Outfit" font-size="16">Vrijdagclub · 87 van 100 delen</text>
+<g>
+<circle cx="110" cy="190" r="26" fill="#ffd2c9"/><circle cx="110" cy="182" r="10" fill="#0a4743"/><path d="M92 206a18 14 0 0 1 36 0z" fill="#0a4743"/>
+<circle cx="160" cy="190" r="26" fill="#9fe1d6"/><circle cx="160" cy="182" r="10" fill="#0a4743"/><path d="M142 206a18 14 0 0 1 36 0z" fill="#0a4743"/>
+<circle cx="210" cy="190" r="26" fill="#fff"/><circle cx="210" cy="182" r="10" fill="#0a4743"/><path d="M192 206a18 14 0 0 1 36 0z" fill="#0a4743"/>
+<circle cx="260" cy="190" r="26" fill="#ff6b55"/><text x="260" y="197" fill="#fff" font-family="Outfit" font-weight="800" font-size="18" text-anchor="middle">+84</text>
+</g>
+<text x="90" y="286" fill="#fff" font-family="Outfit" font-size="15">Jouw deel: 3 van 100</text>
+</g>
+<g>
+<circle cx="400" cy="120" r="46" fill="#ff6b55"/><circle cx="386" cy="104" r="14" fill="#fff" opacity=".35"/><circle cx="400" cy="120" r="24" fill="#fff"/><text x="400" y="130" font-family="Outfit" font-weight="800" font-size="26" text-anchor="middle" fill="#0a2a28">7</text>
+<circle cx="452" cy="196" r="34" fill="#fff"/><circle cx="442" cy="184" r="10" fill="#fff" opacity=".5"/><circle cx="452" cy="196" r="18" fill="#0d5a55"/><text x="452" y="204" font-family="Outfit" font-weight="800" font-size="20" text-anchor="middle" fill="#fff">21</text>
+<circle cx="372" cy="214" r="28" fill="#9fe1d6"/><circle cx="372" cy="214" r="15" fill="#fff"/><text x="372" y="221" font-family="Outfit" font-weight="800" font-size="17" text-anchor="middle" fill="#0a2a28">3</text>
+</g>
+<defs><linearGradient id="cg" x1="0" y1="0" x2="1" y2="1"><stop offset="0" stop-color="#127069" stop-opacity=".9"/><stop offset="1" stop-color="#062f2c" stop-opacity=".3"/></linearGradient></defs>
+</svg>
+</div></section>
+
+<section class="band" id="clubs"><div class="wrap">
+<h2>Clubs met nog plek</h2>
+<p class="lead">Elke club koopt samen een groot pakket loten. Jij kiest hoeveel delen je neemt. <span class="small">Voorbeeldclubs.</span></p>
+<div class="clubs" id="cl"></div>
+</div></section>
+
+<section class="band calc" id="reken"><div class="wrap cc">
+<div><h2>Wat krijg jij als je club wint?</h2>
+<p class="lead">Elke prijs wordt verdeeld naar het aantal delen dat je hebt.</p>
+<div class="cf">
+<label for="prize">Prijs die de club wint<select id="prize"><option value="10000">€ 10.000</option><option value="100000">€ 100.000</option><option value="1000000" selected>€ 1.000.000</option><option value="7500000">€ 7.500.000</option></select></label>
+<label for="share">Jouw delen: <span id="sv">3</span> van 100<input type="range" id="share" min="1" max="20" value="3"></label>
+</div></div>
+<div class="out"><div>Jouw deel van de prijs</div><div class="big" id="yo">€ 30.000</div><p id="ypay">Je betaalt € 15 per trekking.</p></div>
+</div></section>
+
+<section class="band" id="hoe"><div class="wrap">
+<h2>Zo werkt een club</h2>
+<div class="steps">
+<div class="step"><h3>Kies een club</h3><p>Elke club speelt mee in één loterij, met een vast aantal loten.</p></div>
+<div class="step"><h3>Neem je delen</h3><p>Vanaf één deel doe je mee. Meer delen betekent een groter stuk van de prijs.</p></div>
+<div class="step"><h3>Deel de winst</h3><p>Valt er een prijs, dan wordt die automatisch over alle leden verdeeld.</p></div>
+</div></div></section>
+<section class="ideas" id="ideeen"><div class="wrap"><h2>Wat kun je met lotteryclub.nl?</h2><p class="ilead">Een paar ideeën voor de nieuwe eigenaar. De naam is direct bruikbaar en makkelijk te onthouden.</p><div class="igrid"><article><h3>Lottery syndicate</h3><p>Een platform waar mensen samen loten delen en de prijzen eerlijk verdelen.</p></article><article><h3>Werk- en vriendenclubs</h3><p>Een tool waarmee collega's of vrienden hun eigen loterijpot beheren.</p></article><article><h3>Internationale vergelijker</h3><p>Een Engelstalige site die jackpots uit heel Europa vergelijkt.</p></article><article><h3>Ledenclub met voordelen</h3><p>Een abonnementsclub met extra kansen, nieuwsbrief en acties.</p></article></div></div></section><section class="sale" id="te-koop"><div class="wrap"><div>
+<h2>lotteryclub.nl is te koop</h2>
+<p>Deze site laat zien wat je met deze naam kunt bouwen. De eigenaar verkoopt het domein, en deze startsite kan er op verzoek bij.</p>
+<ul><li>Domein: <b>lotteryclub.nl</b></li><li>Overdracht via een escrowdienst is mogelijk</li><li>Prijs op aanvraag, serieuze biedingen zijn welkom</li></ul>
+<p>Liever direct mailen? <b class="mailtxt">verkoop@totohub.nl</b></p></div>
+<form id="bidform"><h3>Doe een bod</h3>
+<div class="row2"><label for="bn">Naam<input id="bn" name="bn" required autocomplete="name"></label>
+<label for="bm">E-mail<input id="bm" name="bm" type="email" required autocomplete="email"></label></div>
+<label for="bb">Je bod in euro<input id="bb" name="bb" inputmode="numeric" placeholder="bijv. 5000"></label>
+<label for="bt">Bericht<textarea id="bt" name="bt" rows="3" placeholder="Waar wil je de naam voor gebruiken?"></textarea></label>
+<button type="submit">Bod klaarzetten</button>
+<div id="bout" hidden></div></form></div></section>
+<footer class="foot"><div class="wrap"><p><b>Wat kost gokken? Stop op tijd. 18+</b></p><p>Demonstratiesite: hier worden geen loten verkocht en geen weddenschappen aangenomen. Alle bedragen, wedstrijden en uitslagen zijn voorbeelden. lotteryclub.nl is niet verbonden met een bestaande loterij of kansspelaanbieder.</p><p>© 2026 lotteryclub.nl · <a href="#te-koop" style="color:inherit">Dit domein is te koop</a></p></div></footer>
+<script>{
+const C=[['Vrijdagclub','Wekelijkse nationale trekking',87,'€ 7,5 mln','vr 20:00'],['Europese Jackpotclub','Grote Europese jackpot',64,'€ 48 mln','di en vr'],['Oudejaarsclub','Oudejaarstrekking',92,'€ 30 mln','31 dec'],['Collega-pot','Maandelijkse trekking',41,'€ 1 mln','1e vd maand']];
+document.getElementById('cl').innerHTML=C.map(c=>`<article class="club"><h3>${c[0]}</h3><p class="g">${c[1]} · trekking ${c[4]}</p><div class="pot">${c[3]}</div><div class="bar"><i style="width:${c[2]}%"></i></div><div class="meta"><span><b>${c[2]}</b> van 100 delen weg</span><span>${100-c[2]} vrij</span></div></article>`).join('');
+const p=document.getElementById('prize'),s=document.getElementById('share'),eur=n=>'€ '+Math.round(n).toLocaleString('nl-NL');
+const up=()=>{const k=+s.value;document.getElementById('sv').textContent=k;document.getElementById('yo').textContent=eur(p.value*k/100);document.getElementById('ypay').textContent='Je betaalt '+eur(k*5)+' per trekking (voorbeeld).'};
+p.addEventListener('input',up);s.addEventListener('input',up);up();
+}</script>
+<script>{const MAIL="verkoop@totohub.nl",DOM="lotteryclub.nl",f=document.getElementById('bidform'),o=document.getElementById('bout');
+f.addEventListener('submit',e=>{e.preventDefault();const g=i=>document.getElementById(i).value.trim();
+const body='Naam: '+g('bn')+'\nE-mail: '+g('bm')+'\nBod: € '+g('bb')+'\n\n'+g('bt');
+const url='mailto:'+MAIL+'?subject='+encodeURIComponent('Bod op '+DOM)+'&body='+encodeURIComponent(body);
+o.hidden=false;o.textContent='';const p=document.createElement('p');p.style.margin='0';p.append('Je bod staat klaar, maar is nog niet verstuurd. ');
+const a=document.createElement('a');a.href=url;a.textContent='Open in je mailprogramma';p.append(a,' of stuur het zelf naar '+MAIL+'.');
+const c=document.createElement('button');c.type='button';c.textContent='Kopieer bericht';c.onclick=()=>{navigator.clipboard.writeText(body).then(()=>c.textContent='Gekopieerd',()=>c.textContent='Kopiëren lukte niet')};o.append(p,c)})}</script>
+<script type="module">const h=self.claude?.hot,$=i=>document.getElementById(i),v=e=>/checkbox|radio/.test(e.type)?e.checked:e.value,was={},t={},L=new Promise(r=>addEventListener('DOMContentLoaded',r)).then(()=>document.querySelectorAll('input,textarea,select').forEach(e=>{if(/^[cr]|-o/.test(e.type)||!/[^a-z](file|select-m.*|pass(wd|words?|code|phrase|port)?|pwd|[a-z]*(secret|token)|(api|private)[\W_]*keys?|cc(n.*)?|(credit|debit)?card(n.*)?|cv[vc]|security[\W_]*(code|num.*)|ssn|iban|pin(code)?|t?otp|(account|routing)[\W_]*n(um(ber)?|o)|one-time)[^a-z]/i.test(['',e.type,e.id,e.name,e.autocomplete,e.ariaLabel,e.placeholder,e.labels?.[0]?.textContent,''].join().replace(/[A-Z]+/g,c=>' '+c)))was[e.id]=v(e)}));let n=0;for(const x of['keydown','pointerdown'])addEventListener(x,e=>e.isTrusted&&(n=0),true);addEventListener('input',e=>{t[e.target.id]=1;h?.snapshot(()=>({_:Object.keys(t).filter(i=>i in was&&$(i)).map(i=>[i,was[i],v($(i))]),n:n+1}))},true);h?.ready(async d=>{await L;if((n=d.n|0)<9)d._?.forEach(([i,a,b])=>{const e=$(i),c=e&&v(e);if(e&&was[i]===a&&c!==b)if(b===!!b)e.click();else if(e.value=b,e.value!==b)e.value=c;else for(const x of['input','change'])e.dispatchEvent(new Event(x,{bubbles:true}))})})</script>
+</body></html>
